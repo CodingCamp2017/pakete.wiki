@@ -1,6 +1,6 @@
 ## Parameter Names of the REST commands:
 
-### Register packet:
+### Register packet (/register):
 * sender_name
 * sender_street
 * sender_zip
@@ -12,9 +12,9 @@
 * size (small, normal, big)
 * weight (kg, float)
 
-### Update packet:
+### Update packet (/updateLocation):
 * packet_id
 * station
 
-### Deliver packet:
+### Deliver packet (/delivered):
 * packet_id
