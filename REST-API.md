@@ -12,5 +12,5 @@
 
 ### Update packet:
 * packet_id
-* is_delivered
+* is_delivered (boolean)
 * station
