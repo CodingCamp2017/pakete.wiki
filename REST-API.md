@@ -8,7 +8,7 @@
 * receiver_zip
 * receiver_city
 * size (small, normal, big)
-* weight
+* weight (kg, float)
 
 ### Update packet:
 * packet_id
