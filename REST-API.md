@@ -1,13 +1,16 @@
 ## Parameter Names of the REST commands:
 
 ### Register packet:
-* senderStreet
-* senderZIP
-* senderCity
-* receiverStreet
-* receiverZIP
-* receiverCity
-* size
+* sender_street
+* sender_zip
+* sender_city
+* receiver_street
+* receiver_zip
+* receiver_city
+* size (small, normal, big)
 * weight
 
 ### Update packet:
+* packet_id
+* is_delivered
+* station
