@@ -15,6 +15,7 @@
 ### Update packet (/updateLocation):
 * packet_id
 * station
+* vehicle (car, foot, plane, rocket)
 
 ### Deliver packet (/delivered):
 * packet_id
