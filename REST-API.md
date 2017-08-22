@@ -14,5 +14,7 @@
 
 ### Update packet:
 * packet_id
-* is_delivered (boolean)
 * station
+
+### Deliver packet
+* packet_id
