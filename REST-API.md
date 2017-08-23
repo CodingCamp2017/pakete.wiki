@@ -12,10 +12,8 @@
 * size (small, normal, big)
 * weight (kg, float)
 
-### Update packet (/updateLocation):
-* packet_id
+### Update packet (/packet/<packet_id>/update):
 * station
 * vehicle (car, foot, plane, rocket)
 
-### Deliver packet (/delivered):
-* packet_id
+### Deliver packet (/packet/<packet_id>/delivered):
