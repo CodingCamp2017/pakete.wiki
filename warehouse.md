@@ -14,7 +14,18 @@ getAverageWeightByTime[grupping, <<(von,bis)>>] return {{'Zeitraum',Zahl'}*}
 
 getCountOfRegistrationByTime[Zeitfilter,<<(von,bis)>>] return {{'Zeitraum','Zahl'}*}
 
-**-form-/-to-/Registration/-grupping-**
+**-form-/-to-/-Tagname-/-grupping-**
+-Tagname-
+* sender_name
+* sender_street
+* sender_zip
+* sender_city
+* receiver_name
+* receiver_street
+* receiver_zip
+* receiver_city
+* size (small, normal, big)
+* weight (kg, float)
 
 getCountOfKeyValueByTime("Tagname z. B. sender_name", Suchtext, Zeitfilter')return {{'Zeitraum','Zahl'}*}
 
