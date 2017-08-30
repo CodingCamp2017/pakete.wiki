@@ -28,9 +28,13 @@ getCountOfcurrentLocationOfPackets(True) return {{'Text',Zahl}}
         
        {'registert': 11295, 'delivery': 4184, 'Schweinfurt': 1, 'Düsseldorf': 1, ...
 
-### **-from-/-to-/timespent_in/**
+### **-from-/-to-/timespent_in_vehicle/**
 
-TODO
+getTimespentIn(False,<<(from,to)>>)
+
+### **-from-/-to-/timespent_in_address/**
+
+getTimespentIn(True,<<(from,to)>>)
 
 ## Return Typ 2 {{'Zeitraum','Zahl'}*}
 
@@ -103,7 +107,11 @@ getCountOfLacationByTime[groupping,ByName=True,onlyCurrentLocation=True,onlyUnde
 
 getCountOfLacationByTime[groupping,ByName=True,onlyCurrentLocation=False,onlyUndeliveryed = False,<<(from,to)>>] 
 
-### **-from-/-to-/timespent_in/-groupping-**
+### **-from-/-to-/timespent_in_vehicle/-groupping-**
+
+TODO
+
+### **-from-/-to-/timespent_in_address/-groupping-**
 
 TODO
 
