@@ -35,7 +35,7 @@ getCountOfKeyValueByTime("Tagname z. B. sender_name", Suchtext, groupping')retur
 
 getCountOfKeyByTime["Tagname z. B. sender_name",groupping) return{{'Zeitraum',{{Ort,Zahl}*}}*}
 
-### **-from-/-to-/location_vehicle_currend/-groupping-**
+### **-from-/-to-/location_vehicle/-groupping-**
 
 getCountOfLacationByTime[groupping,ByName=False,onlyCurrentLocation=True,onlyUndeliveryed = False,<<(from,to)>>] 
 
@@ -43,7 +43,7 @@ getCountOfLacationByTime[groupping,ByName=False,onlyCurrentLocation=True,onlyUnd
 
 getCountOfLacationByTime[groupping,ByName=False,onlyCurrentLocation=False,onlyUndeliveryed = False,<<(from,to)>>] 
 
-### **-from-/-to-/location_address_currend/-groupping-**
+### **-from-/-to-/currend_location_address/-groupping-**
 
 getCountOfLacationByTime[groupping,ByName=True,onlyCurrentLocation=True,onlyUndeliveryed = False,<<(from,to)>>] 
 
@@ -53,8 +53,13 @@ getCountOfLacationByTime[groupping,ByName=True,onlyCurrentLocation=False,onlyUnd
 
 ## Return Typ 1 {{'Text',Zahl}*}
 
+### **-from-/-to-/location_vehicle/**
+
 getCountOfCurrendLocationOfPackets() return {{'Text',Zahl}*}
          {'registert': 10799, 'delivery': 3932, 'truck': 137, 'plane': 115, ...
+
+### **-from-/-to-/location_address/**
+
 getCountOfCurrendLocationOfPackets(True) return {{'Text',Zahl}}
         {'registert': 11295, 'delivery': 4184, 'Schweinfurt': 1, 'Düsseldorf': 1, ...
 
