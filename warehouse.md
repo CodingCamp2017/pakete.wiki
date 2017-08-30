@@ -35,6 +35,18 @@ getCountOfKeyValueByTime("Tagname z. B. sender_name", Suchtext, groupping')retur
 
 getCountOfKeyByTime["Tagname z. B. sender_name",groupping) return{{'Zeitraum',{{Ort,Zahl}*}}*}
 
+-Tagname-
+* sender_name
+* sender_street
+* sender_zip
+* sender_city
+* receiver_name
+* receiver_street
+* receiver_zip
+* receiver_city
+* size 
+* weight 
+
 ### **-from-/-to-/location_vehicle/-groupping-**
 
 getCountOfLacationByTime[groupping,ByName=False,onlyCurrentLocation=True,onlyUndeliveryed = False,<<(from,to)>>] 
