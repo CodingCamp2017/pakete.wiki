@@ -19,12 +19,14 @@ getCountOfKey(Tagname)
 ### **-from-/-to-/location_vehicle/**
 
 getCountOfCurrendLocationOfPackets() return {{'Text',Zahl}*}
-         {'registert': 10799, 'delivery': 3932, 'truck': 137, 'plane': 115, ...
+         
+      {'registert': 10799, 'delivery': 3932, 'truck': 137, 'plane': 115, ...
 
 ### **-from-/-to-/location_address/**
 
 getCountOfCurrendLocationOfPackets(True) return {{'Text',Zahl}}
-        {'registert': 11295, 'delivery': 4184, 'Schweinfurt': 1, 'Düsseldorf': 1, ...
+        
+       {'registert': 11295, 'delivery': 4184, 'Schweinfurt': 1, 'Düsseldorf': 1, ...
 
 
 
