@@ -1,6 +1,21 @@
-## Parameter Names of the REST commands:
+Lieferzeit nach Registrierung
 
-### Register packet (/register):
+## Return Typ 2 {{'Zeitraum','Zahl'}*}
+
+### **-from-/-to-/average_delivery/-groupping-**
+
+getAverageDeliveryTimeByTime[groupping, <<(from,to)>>] 
+
+### **-from-/-to-/average_weight/-groupping-**
+
+getAverageWeightByTime[groupping, <<(from,to)>>] return {{'Zeitraum',Zahl'}*}
+
+### **-from-/-to-/registration/-groupping-**
+
+getCountOfRegistrationByTime[groupping,<<(from,to)>>] return {{'Zeitraum','Zahl'}*}
+
+### **-from-/-to-/-Tagname-/Suchtext/-groupping-** (optional)
+-Tagname-
 * sender_name
 * sender_street
 * sender_zip
@@ -9,33 +24,37 @@
 * receiver_street
 * receiver_zip
 * receiver_city
-* size (small, normal, big)
-* weight (kg, float)
-#### Status Codes:
-- 200 ({id:packet_id}): Packet registered
-- 400 InvalidAction: A key is missing or has invalid value
-  - {message:err_specific_msg, type:"invalid key", key:invalid_key}: Key has invalid value
-  - {message:err_specific_msg, type:"key not found", ky:missing_key}: A Key is missing
-  - {message:err_specific_msg, type:"no data found"}: Neither json nor form data was found in the request
-- 404: Invalid key packet_id
-- 504 ({error:err_specific_msg}): The service encountered a problem with kafka
+* size 
+* weight 
 
-### Update packet (/packet/<packet_id>/update):
-* station
-* vehicle (car, foot, plane, rocket, ship, train, truck, center, failed)
-#### Status Codes:
-- 200 ({}): Packet status updated
-- 400 InvalidAction: A key is missing or has invalid value
-  - {message:err_specific_msg, type:"invalid key", key:invalid_key}: Key has invalid value
-  - {message:err_specific_msg, type:"key not found", key:missing_key}: A Key is missing
-  - {message:err_specific_msg, type:"no data found"}: Neither json nor form data was found in the request
-- 404: Invalid key packet_id
-- 504 ({error:err_specific_msg}): The service encountered a problem with kafka
+getCountOfKeyValueByTime("Tagname z. B. sender_name", Suchtext, groupping')return {{'Zeitraum','Zahl'}*}
 
-### Deliver packet (/packet/<packet_id>/delivered):
-#### Status Codes:
-- 200 ({}): Packet marked as delivered
-- 400 InvalidAction: A key is missing or has invalid value
-  - {message:err_specific_msg, type:"invalid key", key:invalid_key}: Key has invalid value
-- 404: Invalid key packet_id
-- 504 ({error:err_specific_msg}): The service encountered a problem with kafka
+## Return Typ 3 {{'Zeitraum',{{Ort,Zahl}*}}*}
+
+### **-from-/-to-/-Tagname-/-groupping-**
+
+getCountOfKeyByTime["Tagname z. B. sender_name",groupping) return{{'Zeitraum',{{Ort,Zahl}*}}*}
+
+### **-from-/-to-/location_vehicle_currend/-groupping-**
+
+getCountOfLacationByTime[groupping,ByName=False,onlyCurrentLocation=True,onlyUndeliveryed = False,<<(from,to)>>] 
+
+### **-from-/-to-/location_vehicle_alltime/-groupping-**
+
+getCountOfLacationByTime[groupping,ByName=False,onlyCurrentLocation=False,onlyUndeliveryed = False,<<(from,to)>>] 
+
+### **-from-/-to-/location_address_currend/-groupping-**
+
+getCountOfLacationByTime[groupping,ByName=True,onlyCurrentLocation=True,onlyUndeliveryed = False,<<(from,to)>>] 
+
+### **-from-/-to-/location_address_alltime/-groupping-**
+
+getCountOfLacationByTime[groupping,ByName=True,onlyCurrentLocation=False,onlyUndeliveryed = False,<<(from,to)>>] 
+
+## Return Typ 1 {{'Text',Zahl}*}
+
+getCountOfCurrendLocationOfPackets() return {{'Text',Zahl}*}
+         {'registert': 10799, 'delivery': 3932, 'truck': 137, 'plane': 115, ...
+getCountOfCurrendLocationOfPackets(True) return {{'Text',Zahl}}
+        {'registert': 11295, 'delivery': 4184, 'Schweinfurt': 1, 'Düsseldorf': 1, ...
+
