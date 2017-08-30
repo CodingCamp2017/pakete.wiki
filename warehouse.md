@@ -10,7 +10,12 @@ getAverageDeliveryTimeByTime[grupping, <<(von,bis)>>]
 
 getAverageWeightByTime[grupping, <<(von,bis)>>] return {{'Zeitraum',Zahl'}*}
 
+**-form-/-to-/Registration/-grupping-**
+
 getCountOfRegistrationByTime[Zeitfilter,<<(von,bis)>>] return {{'Zeitraum','Zahl'}*}
+
+**-form-/-to-/Registration/-grupping-**
+
 getCountOfKeyValueByTime("Tagname z. B. sender_name", Suchtext, Zeitfilter')return {{'Zeitraum','Zahl'}*}
 
 getCountOfKeyByTime["Tagname z. B. sender_name",Zeitfilter) return{{'Zeitraum',{{Ort,Zahl}*}}*}
