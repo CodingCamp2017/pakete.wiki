@@ -1,28 +1,17 @@
 # addUser
 * email
 * passwort
-* name
 
-# setAddress
+# authentificateUser
 * email
-* passwort
-* address:
-  * street
-  * zip
-  * city
+* password
 
 # deleteUser
-* email
-* passwort
+* session_id
 
-# addPackage
-* email
-* passwort
-* package_id
+# addPacket
+* packet_id
+* session_id
 
-# getPackages
-* email
-* passwort
-* passwort
-
-<- [package_id...]
+# getPackets
+* session_id
