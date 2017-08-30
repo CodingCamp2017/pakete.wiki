@@ -1,20 +1,20 @@
 Lieferzeit nach Registrierung
 
-## Re turn Typ 1 {{'Zeitraum','Zahl'}*}
+## Return Typ 2 {{'Zeitraum','Zahl'}*}
 
 ### **-form-/-to-/AverageDelivery/-grupping-**
 
 getAverageDeliveryTimeByTime[grupping, <<(von,bis)>>] 
 
-**-form-/-to-/AverageWeight/-grupping-**
+### **-form-/-to-/AverageWeight/-grupping-**
 
 getAverageWeightByTime[grupping, <<(von,bis)>>] return {{'Zeitraum',Zahl'}*}
 
-**-form-/-to-/Registration/-grupping-**
+### **-form-/-to-/Registration/-grupping-**
 
 getCountOfRegistrationByTime[Zeitfilter,<<(von,bis)>>] return {{'Zeitraum','Zahl'}*}
 
-**-form-/-to-/-Tagname-/-grupping-**
+### **-form-/-to-/-Tagname-/-grupping-**
 -Tagname-
 * sender_name
 * sender_street
@@ -28,6 +28,8 @@ getCountOfRegistrationByTime[Zeitfilter,<<(von,bis)>>] return {{'Zeitraum','Zahl
 * weight (kg, float)
 
 getCountOfKeyValueByTime("Tagname z. B. sender_name", Suchtext, Zeitfilter')return {{'Zeitraum','Zahl'}*}
+
+## Return Typ 3 {{'Zeitraum',{{Ort,Zahl}*}}*}
 
 getCountOfKeyByTime["Tagname z. B. sender_name",Zeitfilter) return{{'Zeitraum',{{Ort,Zahl}*}}*}
 getCountOfLacationByTime[Zeitfilter,ByName=False,onlyCurrentLocation=True,onlyUndeliveryed = False,<<(von,bis)>>] return {{'Zeitraum',{{Ort,Zahl}*}}*}
