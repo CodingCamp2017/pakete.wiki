@@ -3,10 +3,9 @@ Lieferzeit nach Registrierung
 getAverageDeliveryTimeByTime[Zeitfilter, <<(von,bis)>>] return {{'<Zeitraum>','<Zahl>'}*}
 getAverageWeightByTime[Zeitfilter, <<(von,bis)>>] return {{'<Zeitraum>','<Zahl>'}*}
 getCountOfRegistrationByTime[Zeitfilter,<<(von,bis)>>] return {{'<Zeitraum>','<Zahl>'}*}
-
 getCountOfKeyValueByTime("Tagname z. B. sender_name", <Suchtext>, Zeitfilter')return {{'<Zeitraum>','<Zahl>'}*}
-getCountOfKeyByTime["Tagname z. B. sender_name",Zeitfilter) return{{'<Zeitraum>',{{<Ort>,<Zahl>}*}}*}
 
+getCountOfKeyByTime["Tagname z. B. sender_name",Zeitfilter) return{{'<Zeitraum>',{{<Ort>,<Zahl>}*}}*}
 getCountOfLacationByTime[Zeitfilter,ByName=False,onlyCurrentLocation=True,onlyUndeliveryed = False,<<(von,bis)>>] return {{'<Zeitraum>',{{<Ort>,<Zahl>}*}}*}
 
 getCountOfCurrendLocationOfPackets() return {{'<Text>',<Zahl>}*}
