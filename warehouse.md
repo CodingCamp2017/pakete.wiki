@@ -2,7 +2,7 @@ Lieferzeit nach Registrierung
 
 ## Re turn Typ 1 {{'Zeitraum','Zahl'}*}
 
-###**-form-/-to-/AverageDelivery/-grupping-**
+### **-form-/-to-/AverageDelivery/-grupping-**
 
 getAverageDeliveryTimeByTime[grupping, <<(von,bis)>>] 
 
