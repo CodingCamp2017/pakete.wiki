@@ -53,6 +53,21 @@ getCountOfLacationByTime[groupping,ByName=True,onlyCurrentLocation=False,onlyUnd
 
 ## Return Typ 1 {{'Text',Zahl}*}
 
+### **-from-/-to-/-Tagname-/**
+
+getCountOfKey(Tagname)
+-Tagname-
+* sender_name
+* sender_street
+* sender_zip
+* sender_city
+* receiver_name
+* receiver_street
+* receiver_zip
+* receiver_city
+* size 
+* weight 
+
 ### **-from-/-to-/location_vehicle/**
 
 getCountOfCurrendLocationOfPackets() return {{'Text',Zahl}*}
