@@ -2,9 +2,9 @@ Lieferzeit nach Registrierung
 
 # Return Typ 1 {{'Zeitraum','Zahl'}*}
 
-**<form>/<to>/AverageDelivery/<grupping>**
+**-form-/-to-/AverageDelivery/-grupping-**
 getAverageDeliveryTimeByTime[grupping, <<(von,bis)>>] 
-**<form>/<to>/AverageWeight/<grupping>**
+**-form-/-to-/AverageWeight/-grupping-**
 getAverageWeightByTime[grupping, <<(von,bis)>>] return {{'Zeitraum',Zahl'}*}
 
 getCountOfRegistrationByTime[Zeitfilter,<<(von,bis)>>] return {{'Zeitraum','Zahl'}*}
