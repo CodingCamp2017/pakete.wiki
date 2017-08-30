@@ -16,13 +16,13 @@ getCountOfKey(Tagname)
 * size 
 * (weight) 
 
-### **-from-/-to-/currend_location_vehicle/**
+### **-from-/-to-/location_vehicle_currend/**
 
 getCountOfCurrendLocationOfPackets() return {{'Text',Zahl}*}
          
       {'registert': 10799, 'delivery': 3932, 'truck': 137, 'plane': 115, ...
 
-### **-from-/-to-/currend_location_address/**
+### **-from-/-to-/location_address_currend/**
 
 getCountOfCurrendLocationOfPackets(True) return {{'Text',Zahl}}
         
@@ -86,7 +86,7 @@ getCountOfKeyByTime["Tagname z. B. sender_name",groupping) return{{'Zeitraum',{{
 * size 
 * (weight) 
 
-### **-from-/-to-/currend_location_vehicle/-groupping-**
+### **-from-/-to-/location_vehicle_currend/-groupping-**
 
 getCountOfLacationByTime[groupping,ByName=False,onlyCurrentLocation=True,onlyUndeliveryed = False,<<(from,to)>>] 
 
@@ -94,7 +94,7 @@ getCountOfLacationByTime[groupping,ByName=False,onlyCurrentLocation=True,onlyUnd
 
 getCountOfLacationByTime[groupping,ByName=False,onlyCurrentLocation=False,onlyUndeliveryed = False,<<(from,to)>>] 
 
-### **-from-/-to-/currend_location_address/-groupping-**
+### **-from-/-to-/location_address_currend/-groupping-**
 
 getCountOfLacationByTime[groupping,ByName=True,onlyCurrentLocation=True,onlyUndeliveryed = False,<<(from,to)>>] 
 
