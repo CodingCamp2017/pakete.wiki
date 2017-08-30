@@ -57,7 +57,12 @@ getCountOfRegistrationByTime[groupping,<<(from,to)>>] return {{'Zeitraum','Zahl'
 * receiver_city
 * (size) 
 * (weight) 
--Suchtext- Frei wählbar
+
+-Suchtext- 
+
+Frei wählbar
+
+
 getCountOfKeyValueByTime("Tagname z. B. sender_name", Suchtext, groupping')return {{'Zeitraum','Zahl'}*}
 
 
