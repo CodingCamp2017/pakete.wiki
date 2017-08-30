@@ -5,16 +5,16 @@ Lieferzeit nach Registrierung
 
 getCountOfKey(Tagname)
 -Tagname-
-* sender_name
+* (sender_name)
 * sender_street
 * sender_zip
 * sender_city
-* receiver_name
+* (receiver_name)
 * receiver_street
 * receiver_zip
 * receiver_city
 * size 
-* weight 
+* (weight) 
 
 ### **-from-/-to-/location_vehicle/**
 
@@ -45,19 +45,19 @@ getAverageWeightByTime[groupping, <<(from,to)>>] return {{'Zeitraum',Zahl'}*}
 
 getCountOfRegistrationByTime[groupping,<<(from,to)>>] return {{'Zeitraum','Zahl'}*}
 
-### **-from-/-to-/-Tagname-/Suchtext/-groupping-** (optional)
+### **-from-/-to-/-Tagname-/-Suchtext-/-groupping-** (optional)
 -Tagname-
-* sender_name
+* (sender_name)
 * sender_street
 * sender_zip
 * sender_city
-* receiver_name
+* (receiver_name)
 * receiver_street
 * receiver_zip
 * receiver_city
-* size 
-* weight 
-
+* (size) 
+* (weight) 
+-Suchtext- Frei wählbar
 getCountOfKeyValueByTime("Tagname z. B. sender_name", Suchtext, groupping')return {{'Zeitraum','Zahl'}*}
 
 
@@ -70,16 +70,16 @@ getCountOfKeyValueByTime("Tagname z. B. sender_name", Suchtext, groupping')retur
 getCountOfKeyByTime["Tagname z. B. sender_name",groupping) return{{'Zeitraum',{{Ort,Zahl}*}}*}
 
 -Tagname-
-* sender_name
+* (sender_name)
 * sender_street
 * sender_zip
 * sender_city
-* receiver_name
+* (receiver_name)
 * receiver_street
 * receiver_zip
 * receiver_city
 * size 
-* weight 
+* (weight) 
 
 ### **-from-/-to-/location_vehicle/-groupping-**
 
