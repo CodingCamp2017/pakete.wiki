@@ -1,5 +1,5 @@
 Lieferzeit nach Registrierung
-## Return Typ 1 {{'Text',Zahl}*}
+## Return Type 1 {{'Text',Zahl}*}
 
 ### **-from-/-to-/-Tagname-**
 
@@ -36,21 +36,21 @@ getTimespentIn(False,<<(from,to)>>)
 
 getTimespentIn(True,<<(from,to)>>)
 
-## Return Typ 2 {{'Zeitraum','Zahl'}*}
+## Return Type 2 {{'Zeitraum','Zahl'}*}
 
-### **-from-/-to-/average_delivery/-groupping-**
+### **-from-/-to-/average_delivery/-grouping-**
 
-getAverageDeliveryTimeByTime[groupping, <<(from,to)>>] 
+getAverageDeliveryTimeByTime[grouping, <<(from,to)>>] 
 
-### **-from-/-to-/average_weight/-groupping-**
+### **-from-/-to-/average_weight/-grouping-**
 
-getAverageWeightByTime[groupping, <<(from,to)>>] return {{'Zeitraum',Zahl'}*}
+getAverageWeightByTime[grouping, <<(from,to)>>] return {{'Zeitraum',Zahl'}*}
 
-### **-from-/-to-/registration/-groupping-**
+### **-from-/-to-/registration/-grouping-**
 
-getCountOfRegistrationByTime[groupping,<<(from,to)>>] return {{'Zeitraum','Zahl'}*}
+getCountOfRegistrationByTime[grouping,<<(from,to)>>] return {{'Zeitraum','Zahl'}*}
 
-### **-from-/-to-/-Tagname-/-Suchtext-/-groupping-** (optional)
+### **-from-/-to-/-Tagname-/-Suchtext-/-grouping-** (optional)
 -Tagname-
 * (sender_name)
 * sender_street
@@ -68,16 +68,16 @@ getCountOfRegistrationByTime[groupping,<<(from,to)>>] return {{'Zeitraum','Zahl'
 Frei wählbar
 
 
-getCountOfKeyValueByTime("Tagname z. B. sender_name", Suchtext, groupping')return {{'Zeitraum','Zahl'}*}
+getCountOfKeyValueByTime("Tagname z. B. sender_name", Suchtext, grouping')return {{'Zeitraum','Zahl'}*}
 
 
 
 
-## Return Typ 3 {{'Zeitraum',{{Ort,Zahl}*}}*}
+## Return Type 3 {{'Zeitraum',{{Ort,Zahl}*}}*}
 
-### **-from-/-to-/-Tagname-/-groupping-**
+### **-from-/-to-/-Tagname-/-grouping-**
 
-getCountOfKeyByTime["Tagname z. B. sender_name",groupping) return{{'Zeitraum',{{Ort,Zahl}*}}*}
+getCountOfKeyByTime["Tagname z. B. sender_name",grouping) return{{'Zeitraum',{{Ort,Zahl}*}}*}
 
 -Tagname-
 * (sender_name)
@@ -91,27 +91,27 @@ getCountOfKeyByTime["Tagname z. B. sender_name",groupping) return{{'Zeitraum',{{
 * size 
 * (weight) 
 
-### **-from-/-to-/location_vehicle_current/-groupping-**
+### **-from-/-to-/location_vehicle_current/-grouping-**
 
-getCountOfLacationByTime[groupping,ByName=False,onlyCurrentLocation=True,onlyUndeliveryed = False,<<(from,to)>>] 
+getCountOfLacationByTime[grouping,ByName=False,onlyCurrentLocation=True,onlyUndeliveryed = False,<<(from,to)>>] 
 
-### **-from-/-to-/location_vehicle_alltime/-groupping-**
+### **-from-/-to-/location_vehicle_alltime/-grouping-**
 
-getCountOfLacationByTime[groupping,ByName=False,onlyCurrentLocation=False,onlyUndeliveryed = False,<<(from,to)>>] 
+getCountOfLacationByTime[grouping,ByName=False,onlyCurrentLocation=False,onlyUndeliveryed = False,<<(from,to)>>] 
 
-### **-from-/-to-/location_address_current/-groupping-**
+### **-from-/-to-/location_address_current/-grouping-**
 
-getCountOfLacationByTime[groupping,ByName=True,onlyCurrentLocation=True,onlyUndeliveryed = False,<<(from,to)>>] 
+getCountOfLacationByTime[grouping,ByName=True,onlyCurrentLocation=True,onlyUndeliveryed = False,<<(from,to)>>] 
 
-### **-from-/-to-/location_address_alltime/-groupping-**
+### **-from-/-to-/location_address_alltime/-grouping-**
 
-getCountOfLacationByTime[groupping,ByName=True,onlyCurrentLocation=False,onlyUndeliveryed = False,<<(from,to)>>] 
+getCountOfLacationByTime[grouping,ByName=True,onlyCurrentLocation=False,onlyUndeliveryed = False,<<(from,to)>>] 
 
-### **-from-/-to-/timespent_in_vehicle/-groupping-**
+### **-from-/-to-/timespent_in_vehicle/-grouping-**
 
-getTimespentInByTime[groupping,False, <<(from,to)>>]
+getTimespentInByTime[grouping,False, <<(from,to)>>]
 
-### **-from-/-to-/timespent_in_address/-groupping-**
+### **-from-/-to-/timespent_in_address/-grouping-**
 
-getTimespentInByTime[groupping,True, <<(from,to)>>]
+getTimespentInByTime[grouping,True, <<(from,to)>>]
 
