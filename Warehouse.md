@@ -109,9 +109,9 @@ getCountOfLacationByTime[groupping,ByName=True,onlyCurrentLocation=False,onlyUnd
 
 ### **-from-/-to-/timespent_in_vehicle/-groupping-**
 
-TODO
+getTimespentInByTime[groupping,False, <<(from,to)>>]
 
 ### **-from-/-to-/timespent_in_address/-groupping-**
 
-TODO
+getTimespentInByTime[groupping,True, <<(from,to)>>]
 
