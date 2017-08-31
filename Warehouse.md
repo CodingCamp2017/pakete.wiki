@@ -1,7 +1,7 @@
 Lieferzeit nach Registrierung
 ## Return Typ 1 {{'Text',Zahl}*}
 
-### **-from-/-to-/-Tagname-/**
+### **-from-/-to-/-Tagname-**
 
 getCountOfKey(Tagname)
 -Tagname-
@@ -16,13 +16,13 @@ getCountOfKey(Tagname)
 * size 
 * (weight) 
 
-### **-from-/-to-/location_vehicle_current/**
+### **-from-/-to-/location_vehicle_current**
 
 getCountOfcurrentLocationOfPackets() return {{'Text',Zahl}*}
          
       {'registert': 10799, 'delivery': 3932, 'truck': 137, 'plane': 115, ...
 
-### **-from-/-to-/location_address_current/**
+### **-from-/-to-/location_address_current**
 
 getCountOfcurrentLocationOfPackets(True) return {{'Text',Zahl}}
         
